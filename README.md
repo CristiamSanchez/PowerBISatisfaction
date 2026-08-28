@@ -77,6 +77,12 @@ Power BI enables users to interact with the dashboard and dynamically explore em
 
 The report can be used to compare different survey periods, demographic groups, recruitment sources, and satisfaction categories.
 
+## 🎥 Interactive Dashboard Demo
+
+The following preview demonstrates how the dashboard can be used to compare employee satisfaction results and explore workforce information interactively.
+
+![Power BI Dashboard Demo](assets/dashboard-demo.gif)
+
 ## 🧩 Data Sources
 
 The project uses structured datasets in CSV and Excel formats.
@@ -100,7 +106,9 @@ Data preparation and transformation were performed before building the final Pow
 
 The Power BI semantic model integrates employee, survey, recruitment, and historical workforce information to support the dashboard analysis.
 
-> A Power BI data model diagram will be added here.
+The model connects employee information with satisfaction surveys, recruitment sources, and historical workforce data, enabling analysis across multiple HR dimensions.
+
+![Power BI Data Model](docs/data-model.png)
 
 ## 🛠️ Tools & Technologies
 
@@ -162,14 +170,24 @@ The file can be downloaded and opened using Microsoft Power BI Desktop.
 * ✅ Professional GitHub documentation.
 * ✅ Dashboard preview.
 
+### Completed
+
+- ✅ Employee satisfaction dashboard.
+- ✅ Comparison between two interview periods.
+- ✅ Demographic analysis.
+- ✅ Recruitment source analysis.
+- ✅ Workforce growth analysis.
+- ✅ Professional GitHub documentation.
+- ✅ Dashboard preview.
+- ✅ Power BI data model documentation.
+- ✅ Interactive dashboard demonstration.
+
 ### Next Steps
 
-* ⏳ Add the Power BI data model diagram.
-* ⏳ Add an animated dashboard demonstration.
-* ⏳ Explore additional demographic segmentation.
-* ⏳ Add department-level analysis.
-* ⏳ Explore Power BI Project (`.pbip`) format.
-* ⏳ Explore CI validation with GitHub Actions.
+- ⏳ Explore additional demographic segmentation.
+- ⏳ Add department-level analysis.
+- ⏳ Explore Power BI Project (`.pbip`) format.
+- ⏳ Explore CI validation with GitHub Actions.
 
 ## 👨‍💻 Author
 
